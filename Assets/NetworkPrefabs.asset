@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66869b09091574e4c972f42f5ae2268e, type: 3}
+  m_Name: NetworkPrefabs
+  m_EditorClassIdentifier: PurrNet.Runtime::PurrNet.NetworkPrefabs
+  autoGenerate: 1
+  networkOnly: 1
+  poolByDefault: 0
+  folder: {fileID: 102900000, guid: 00000000000000001000000000000000, type: 3}
+  linkedNetworkPrefabs: []
+  prefabs:
+  - guid: 1ba0a4057e9cd6c48ad13af788f72bf7
+    prefab: {fileID: 7945323464660728158, guid: 1ba0a4057e9cd6c48ad13af788f72bf7, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 3109672e522509b48abc6e7c3acadd05
+    prefab: {fileID: 6674644624055748273, guid: 3109672e522509b48abc6e7c3acadd05, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 4ce68668d9964dc44ad217f79d7054b9
+    prefab: {fileID: 6501427855084971960, guid: 4ce68668d9964dc44ad217f79d7054b9, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 792669135bfc2ea4bbc748dac63d0308
+    prefab: {fileID: 2835848351311946484, guid: 792669135bfc2ea4bbc748dac63d0308, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: f47310bac9c3a3d45a6f2fafd35c55bd
+    prefab: {fileID: 293646683517668865, guid: f47310bac9c3a3d45a6f2fafd35c55bd, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 73dc220b2b679f644aa60ef1264ee09e
+    prefab: {fileID: 2784074255752614358, guid: 73dc220b2b679f644aa60ef1264ee09e, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 318611f6c58d8404ab01557d18d27727
+    prefab: {fileID: 2784074255752614358, guid: 318611f6c58d8404ab01557d18d27727, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 3646f4972a397a24dae0ae967b8336a9
+    prefab: {fileID: 2784074255752614358, guid: 3646f4972a397a24dae0ae967b8336a9, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 44c41d5b26c0ba040946ae1a54fe9fc6
+    prefab: {fileID: 2784074255752614358, guid: 44c41d5b26c0ba040946ae1a54fe9fc6, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 450763350e9ce9043b175fb230ee10bd
+    prefab: {fileID: 2784074255752614358, guid: 450763350e9ce9043b175fb230ee10bd, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: cc637d85ccabf4141aa2a5b6d12d032c
+    prefab: {fileID: 2784074255752614358, guid: cc637d85ccabf4141aa2a5b6d12d032c, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 08009b5022727ae42aea6521cf6f5abb
+    prefab: {fileID: 2835848351311946484, guid: 08009b5022727ae42aea6521cf6f5abb, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 10a4ecbdaa91ab648a3089cd736dae05
+    prefab: {fileID: 2835848351311946484, guid: 10a4ecbdaa91ab648a3089cd736dae05, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 292a4fc40ede52842b7b0391babeccaa
+    prefab: {fileID: 2835848351311946484, guid: 292a4fc40ede52842b7b0391babeccaa, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 2c053d36f1aeccf499146c35474e1587
+    prefab: {fileID: 2784074255752614358, guid: 2c053d36f1aeccf499146c35474e1587, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 3deb25b2ee4c19d46a5e1439a1167214
+    prefab: {fileID: 2835848351311946484, guid: 3deb25b2ee4c19d46a5e1439a1167214, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 9878a620c673e4d42a38ef187e05a646
+    prefab: {fileID: 2835848351311946484, guid: 9878a620c673e4d42a38ef187e05a646, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: fdb990dc072a16c4380c8cc31bb2f2ca
+    prefab: {fileID: 2835848351311946484, guid: fdb990dc072a16c4380c8cc31bb2f2ca, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 5205d9dfbf2ac9543af7e70f3435e176
+    prefab: {fileID: 2543770539685536869, guid: 5205d9dfbf2ac9543af7e70f3435e176, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 7cd44e6f37a1e2d4598423e6868442b9
+    prefab: {fileID: 2543770539685536869, guid: 7cd44e6f37a1e2d4598423e6868442b9, type: 3}
+    pooled: 0
+    warmupCount: 5
+  - guid: 1829c7fff610501478fabae4ada88870
+    prefab: {fileID: 2543770539685536869, guid: 1829c7fff610501478fabae4ada88870, type: 3}
+    pooled: 0
+    warmupCount: 5

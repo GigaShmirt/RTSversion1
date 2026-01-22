@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Resources/UI%20Elements/Building%20UI/ExpansionPlot/Stylesheet.uss?fileID=7433441132597879392&amp;guid=4c1104f5ed774d74eb3afe8e37dd8514&amp;type=3#Stylesheet"/>
+    <ui:VisualElement name="TopBar" style="flex-grow: 1; position: absolute; left: auto; bottom: auto; top: auto; right: auto; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 5px; padding-right: 5px; padding-bottom: 5px; padding-left: 5px; background-color: rgba(2, 0, 46, 0.95); -unity-background-image-tint-color: rgb(209, 209, 209); flex-direction: row; height: 43px; width: auto; -unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=5f0f0f9afb285fe48b0f092b1e225c46&amp;type=3#NotInter-Regular&quot;); justify-content: flex-start;">
+        <ui:Label text="Matter: " name="MatterLabel" style="color: rgb(255, 255, 255);"/>
+        <ui:Label text="" name="MatterAmount" style="color: rgb(255, 255, 255); width: 45px;"/>
+        <ui:Label text="Gold: " name="GoldLabel" style="color: rgb(255, 255, 255);"/>
+        <ui:Label text="" name="GoldAmount" style="color: rgb(255, 255, 255); width: 45px;"/>
+        <ui:Label text="Mana: " name="ManaLabel" style="color: rgb(255, 255, 255);"/>
+        <ui:Label text="" name="ManaAmount" style="color: rgb(255, 255, 255); width: 45px;"/>
+        <ui:Label text="Order: " name="OrderLabel" style="color: rgb(255, 255, 255);"/>
+        <ui:Label text="" name="OrderAmount" style="color: rgb(255, 255, 255); width: 45px;"/>
+        <ui:Label text="Chaos: " name="ChaosLabel" style="color: rgb(255, 255, 255);"/>
+        <ui:Label text="" name="ChaosAmount" style="color: rgb(255, 255, 255); width: 45px;"/>
+        <ui:Label text="Decay: " name="DecayLabel" style="color: rgb(255, 255, 255);"/>
+        <ui:Label text="" name="DecayAmount" style="color: rgb(255, 255, 255); width: 45px;"/>
+        <ui:Label text="Creation: " name="CreationLabel" style="color: rgb(255, 255, 255);"/>
+        <ui:Label text="" name="CreationAmount" style="color: rgb(255, 255, 255); width: 45px;"/>
+    </ui:VisualElement>
+</ui:UXML>
